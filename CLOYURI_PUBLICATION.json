@@ -1,0 +1,8 @@
+{
+  "path": "vendor/qcom/opensource/fst-manager",
+  "repository": "cloyuri_android_vendor_qcom_opensource_fst-manager",
+  "source_revision": "a93466af1c4ce188de2186bc1d126b1167df48b7",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
